@@ -1,0 +1,173 @@
+/*
+ Theme Name:   Law Office Lite Child
+ Theme URI:    http://example.com/
+ Description:  Child theme for Law Office Lite
+ Author:       Forrest Smith
+ Template:     law-office-lite
+ Version:      1.0.0
+ Text Domain:  law-office-lite-child
+*/
+
+/* =========================
+   Top Info Bar
+   ========================= */
+.top-info-bar {
+    background-color: #f8f9fa;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    z-index: 1050;
+}
+
+.top-info-bar a,
+.top-info-bar .social-links a {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    color: #495057;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.top-info-bar a:hover {
+    color: #000000;
+}
+
+.top-info-bar .social-links i {
+    font-size: 0.9rem;
+}
+
+/* =========================
+   Main Navbar / Header
+   ========================= */
+.header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    padding: 0.5rem 0;
+    z-index: 1000;
+}
+
+.header .logo {
+    display: flex;
+    align-items: center;
+}
+
+.header .logo .navbar-brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #000000;
+    text-decoration: none;
+}
+
+.header .logo .navbar-brand:hover {
+    color: #000000;
+}
+
+/* Navbar links */
+.header .nav-item {
+    margin-left: 0.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.header .nav-link {
+    padding: 0.5rem 1rem;
+    font-weight: 500;
+    color: #212529;
+    transition: color 0.2s ease, background 0.2s ease;
+}
+
+.header .nav-link:hover {
+    color: #000000;
+}
+
+/* Navbar buttons */
+.header .btn {
+    padding: 0.35rem 1rem;
+    font-weight: 500;
+    border-radius: 0.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.header .btn:hover {
+    background-color: #000000;
+    color: #fff;
+    border-color: #000000;
+}
+
+/* Hamburger toggle */
+.navbar-toggler {
+    border: none;
+    outline: none;
+    display: block;
+}
+
+.navbar-toggler-icon {
+    width: 25px;
+    height: 3px;
+    background-color: #000000;
+    display: block;
+    position: relative;
+}
+
+.navbar-toggler-icon::before,
+.navbar-toggler-icon::after {
+    content: '';
+    width: 25px;
+    height: 3px;
+    background-color: #000000;
+    position: absolute;
+    left: 0;
+    transition: 0.3s;
+}
+
+.navbar-toggler-icon::before { top: -8px; }
+.navbar-toggler-icon::after { top: 8px; }
+
+@media (min-width: 992px) {
+    .navbar-toggler {
+        display: none;
+    }
+}
+    .top-info-bar {
+        font-size: 0.75rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .header .navbar-nav .nav-item,
+    .header .btn {
+        justify-content: center;
+        width: 100%;
+        margin-top: 0.5rem;
+    }
+
+    .header .logo {
+        justify-content: center;
+        margin-bottom: 0.5rem;
+    }
+
+/* Smooth transitions */
+.header .nav-link,
+.header .btn {
+    transition: all 0.2s ease-in-out;
+}
+
+/* Optional spacing between top bar and navbar */
+.top-info-bar + .header {
+    margin-top: 0px;
+}
+.navbar-collapse {
+    display: none; /* Bootstrap handles toggling */
+}
+
+.navbar-collapse.show {
+    display: flex !important;
+    flex-direction: column;
+}
+    .navbar-collapse {
+        display: flex !important;
+        flex-direction: row;
+    }
